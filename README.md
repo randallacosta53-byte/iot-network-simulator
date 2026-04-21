@@ -51,7 +51,7 @@ Useful for understanding:
 ## Network Design
 A Packet Tracer file is included to represent the physical/logical network:
 ```bash
-assets/network_topology.pkt
+assets/iot-network.pkt
 ```
 ---
 
